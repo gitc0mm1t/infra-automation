@@ -1,0 +1,38 @@
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+override.tf
+override.tf.json
+# real variable values and backend settings stay local; *.example files are committed
+*.tfvars
+!*.tfvars.example
+backend.hcl
+# NOTE: .terraform.lock.hcl IS committed on purpose (pins provider versions)
+
+# --- Secrets / keys: never commit ---
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.env
+.vault_pass
+.vault_pass.txt
+ansible/group_vars/all/vault.yml
+
+# --- Ansible ---
+*.retry
+.ansible/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- OS / editors ---
+.DS_Store
+.idea/
+.vscode/
