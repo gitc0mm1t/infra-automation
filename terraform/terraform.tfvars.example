@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars (that file is git-ignored) and adjust.
+# Your public IP: curl -s https://checkip.amazonaws.com   -> append /32
+allowed_ssh_cidr = "203.0.113.10/32"
+
+# Optional overrides:
+# aws_region      = "us-west-2"
+# instance_type   = "t3.micro"
+# instance_count  = 2
