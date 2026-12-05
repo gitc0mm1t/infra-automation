@@ -1,4 +1,4 @@
-# Infrastructure Automation at Scale
+### Infrastructure Automation at Scale
 
 Provision AWS EC2 servers with **Terraform**, then configure them and deploy a dockerized application with
 **Ansible** and **docker-compose**, finding the servers automatically through the **AWS dynamic inventory**.
